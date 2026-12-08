@@ -3,7 +3,7 @@
     "https://www.sreality.cz/detail/pronajem/byt/4+kk/praha-bubenec-n-a-nekrasova/2511282252": {
       "signature": "ca6bcbbc8a527ef4e5efd3837cb186d53f88af8a23280778a46d447c7c000dca",
       "rent": 46990,
-      "checked_at": "2026-12-07T21:28:21.632352+00:00",
+      "checked_at": "2026-12-08T20:03:58.873380+00:00",
       "notification": "accepted"
     },
     "https://www.sreality.cz/detail/pronajem/byt/4+1/praha-bubenec-lotysska/903549004": {
@@ -25,7 +25,7 @@
     "https://www.sreality.cz/detail/pronajem/byt/3+kk/praha-bubenec-eliasova/924848204": {
       "signature": "9ac9989571cbfb0bf9db57b567db73f384e11f9511f58385ab8f2d1adbc277a8",
       "rent": 55000,
-      "checked_at": "2026-12-07T21:28:21.632352+00:00"
+      "checked_at": "2026-12-08T20:03:58.873380+00:00"
     },
     "https://www.sreality.cz/detail/pronajem/byt/3+1/praha-hradcany-na-valech/1581191244": {
       "signature": "0662de31831166519d452055fcc8d117167757d23f5e6e291707edd07e442436",
@@ -93,7 +93,7 @@
     "https://www.sreality.cz/detail/pronajem/byt/3+1/praha-bubenec-milady-horakove/1584341068": {
       "signature": "cb909ef0218bf9b6f9cc71c5c2a8b8c6cea386aa4e4af67c1d73529a7bdd7611",
       "rent": 37000,
-      "checked_at": "2026-12-07T21:28:21.632352+00:00",
+      "checked_at": "2026-12-08T20:03:58.873380+00:00",
       "notification": "accepted"
     },
     "https://www.sreality.cz/detail/pronajem/byt/3+1/praha-bubenec-socharska/130945100": {
@@ -104,13 +104,13 @@
     "https://www.sreality.cz/detail/pronajem/byt/3+1/praha-bubenec-bubenecska/356388940": {
       "signature": "d4be0ebc213d1118504d8244e33b1aadaad6bf579ebc958a9dfbb3ae26a3b32f",
       "rent": 41900,
-      "checked_at": "2026-12-07T21:28:21.632352+00:00",
+      "checked_at": "2026-12-08T20:03:58.873380+00:00",
       "notification": "accepted"
     },
     "https://www.sreality.cz/detail/pronajem/byt/3+kk/praha-bubenec-bubenecska/1865289804": {
       "signature": "a03904bbdf187daeaa0b0dc56d6ea98236d4a73f25698f1aec566a970f1fc681",
       "rent": 39000,
-      "checked_at": "2026-12-07T21:28:21.632352+00:00",
+      "checked_at": "2026-12-08T20:03:58.873380+00:00",
       "notification": "accepted"
     },
     "https://www.sreality.cz/detail/pronajem/byt/3+1/praha-hradcany-na-valech/213696588": {
@@ -126,7 +126,7 @@
     "https://svoboda-williams.com/pronajem/byty/detail/34172-eliasova": {
       "signature": "18a93575f17bdbc5d5a4ffd4de595db828d53177d22311c49cad6ce3cdeb21f3",
       "rent": 55000.0,
-      "checked_at": "2026-12-07T21:28:21.632352+00:00"
+      "checked_at": "2026-12-08T20:03:58.873380+00:00"
     },
     "https://svoboda-williams.com/pronajem/byty/detail/115115-na-valech": {
       "signature": "117db18298b27490dd3e2b642aa23edaeb7c6db8a140dcfa1c790e1c6b2e5b03",
@@ -136,7 +136,7 @@
     "https://reality.idnes.cz/detail/pronajem/byt/praha-7-ovenecka/6acf92b59cd0fa3396024a0c/": {
       "signature": "4ee0eb2b403937056ac65ea42a19de4b35f357b4041a3afa71ec0748dcae7935",
       "rent": 40000.0,
-      "checked_at": "2026-12-07T21:28:21.632352+00:00"
+      "checked_at": "2026-12-08T20:03:58.873380+00:00"
     },
     "https://reality.idnes.cz/detail/pronajem/byt/praha-6-dr-zikmunda-wintra/6ac5fc9685c9e13559007042/": {
       "signature": "6a8da700c5bdc6b70fdefe43496be096c4219feb7ee25a42bfb2ecbaa7eb8261",
@@ -146,17 +146,17 @@
     "https://reality.idnes.cz/detail/pronajem/byt/praha-6-dr-zikmunda-wintra/6ad869649f17aa0989033c63/": {
       "signature": "c2d55707a6c3835c99bb22aa1d1064807d0faa51cf55e4751084cc3c0ebd2b3d",
       "rent": 47000.0,
-      "checked_at": "2026-12-07T21:28:21.632352+00:00"
+      "checked_at": "2026-12-08T20:03:58.873380+00:00"
     },
     "https://reality.idnes.cz/detail/pronajem/byt/praha-7-letenske-namesti/6ab129c39d083e82ee089f9b/": {
       "signature": "a9829c9fff1ba45ea60077abe1a7bb58a02b00410b18480a3a1af50d1629a974",
       "rent": 44000.0,
-      "checked_at": "2026-12-07T21:28:21.632352+00:00"
+      "checked_at": "2026-12-08T20:03:58.873380+00:00"
     },
     "https://reality.idnes.cz/detail/pronajem/byt/praha-7-milady-horakove/6aaff04b75fde59c48098ce2/": {
       "signature": "c6353f17a89a84dacd5f9abfc9e5f3879cab44d9ddaa78d8d185eaca035e60b9",
       "rent": 37000.0,
-      "checked_at": "2026-12-07T21:28:21.632352+00:00"
+      "checked_at": "2026-12-08T20:03:58.873380+00:00"
     },
     "https://reality.idnes.cz/detail/pronajem/byt/praha-7-socharska/6ac7fb54f2dbf1219900b1b7/": {
       "signature": "1e940da01c9b90da8fe7138a0d12524a98b80be292841c55e51ea7b6260d1543",
@@ -166,17 +166,17 @@
     "https://reality.idnes.cz/detail/pronajem/byt/praha-6-bubenecska/6ac79a2837477d7fb4001be9/": {
       "signature": "7a661144ef5f2b9b308597518f8cb0b7909906e0d5ab07917677e5676d7b79d4",
       "rent": 41900.0,
-      "checked_at": "2026-12-07T21:28:21.632352+00:00"
+      "checked_at": "2026-12-08T20:03:58.873380+00:00"
     },
     "https://reality.idnes.cz/detail/pronajem/byt/praha-6-bubenecska/6ac799a38eb9c8c3df0b0c56/": {
       "signature": "2f4f4250b6db36cfbc0f29a83333b4445c404b8e7d12f7a318b967f052421930",
       "rent": 39000.0,
-      "checked_at": "2026-12-07T21:28:21.632352+00:00"
+      "checked_at": "2026-12-08T20:03:58.873380+00:00"
     },
     "https://reality.idnes.cz/detail/pronajem/byt/praha-6-n-a-nekrasova/6ab100e54062a98e29093edf/": {
       "signature": "50e2d2c2199007dff635c5a2cfb4f75e125c510139021278b0bd9faf10e42fc8",
       "rent": 49900.0,
-      "checked_at": "2026-12-07T21:28:21.632352+00:00"
+      "checked_at": "2026-12-08T20:03:58.873380+00:00"
     },
     "https://reality.idnes.cz/detail/pronajem/byt/praha-7-havanska/6a5ddd48797190205e0afb1c/": {
       "signature": "1b65127076f428b9ec5c25b9cc1b4b9cc6e1e9426913c054952bed120ae2bd25",
@@ -223,13 +223,13 @@
     "https://www.sreality.cz/detail/pronajem/byt/3+kk/praha-bubenec-milady-horakove/170324044": {
       "signature": "a936d7d93da0d92495016a395762a30152423428b93a9fdd615d6bf3bf739955",
       "rent": 35000,
-      "checked_at": "2026-12-07T21:28:21.632352+00:00",
+      "checked_at": "2026-12-08T20:03:58.873380+00:00",
       "notification": "accepted"
     },
     "https://www.sreality.cz/detail/pronajem/byt/5+1/praha-bubenec-v-sadech/2528317516": {
       "signature": "a96aa4302e054771042e33bd2ad9874770422752a1c46ee9a79d9c580d0159de",
       "rent": 62000,
-      "checked_at": "2026-12-07T21:28:21.632352+00:00",
+      "checked_at": "2026-12-08T20:03:58.873380+00:00",
       "notification": "accepted"
     },
     "https://www.sreality.cz/detail/pronajem/byt/3+kk/praha-bubenec-veletrzni/724705356": {
@@ -247,7 +247,7 @@
     "https://reality.idnes.cz/detail/pronajem/byt/praha-7-milady-horakove/6a4210f4124d652f9707fc05/": {
       "signature": "488774b1318c5318ecd0858df8e982af81384f9cc15dd1a6df6ca8e6a9cd3fe2",
       "rent": 37000.0,
-      "checked_at": "2026-12-07T21:28:21.632352+00:00"
+      "checked_at": "2026-12-08T20:03:58.873380+00:00"
     },
     "https://reality.idnes.cz/detail/pronajem/byt/praha-milady-horakove/6adcf2cb0acfd6f5f60acd1d/": {
       "signature": "bc4727156fa794ddf51f09ae22b667a2f20623b24e91ccd6f333779a408f7b6d",
@@ -284,9 +284,9 @@
       "notification": "accepted"
     },
     "https://www.bezrealitky.cz/nemovitosti-byty-domy/294703-nabidka-pronajem-bytu-puskinovo-namesti": {
-      "signature": "a643bac0b465166eb1c427586c867c8f903881e42f10cc5adb92b6f587da69ce",
+      "signature": "a06e565368a3fffc0484af0051819ddc56291505bfd500cc8aaedea37103941a",
       "rent": 38000,
-      "checked_at": "2026-12-07T21:28:21.632352+00:00",
+      "checked_at": "2026-12-08T20:03:58.873380+00:00",
       "notification": "accepted"
     },
     "https://reality.idnes.cz/detail/pronajem/byt/praha-6-muchova/6ae86ca418860a3da80992e0/": {
@@ -368,54 +368,54 @@
     "https://www.sreality.cz/detail/pronajem/byt/3+1/praha-bubenec-cs-armady/834039884": {
       "signature": "b220dd1faa1adf5f62914ffa827442f5467a180b024515c1809cd4801ebc6f2f",
       "rent": 35000,
-      "checked_at": "2026-12-07T21:28:21.632352+00:00",
+      "checked_at": "2026-12-08T20:03:58.873380+00:00",
       "notification": "accepted"
     },
     "https://www.bezrealitky.cz/nemovitosti-byty-domy/1092898-nabidka-pronajem-bytu-dr-zikmunda-wintra-praha": {
       "signature": "acc12a6208e04eacff052fa9fcd2f9c841a5c50893c52a170ada92d6eaa4f196",
       "rent": 37700,
-      "checked_at": "2026-12-07T21:28:21.632352+00:00",
+      "checked_at": "2026-12-08T20:03:58.873380+00:00",
       "notification": "accepted"
     },
     "https://www.sreality.cz/detail/pronajem/byt/3+1/praha-bubenec-dr-zikmunda-wintra/773546060": {
       "signature": "510e8f8733dcb1041b7a99c2bba656dfa671781a0321781fffc95b372cca2f5d",
       "rent": 37500,
-      "checked_at": "2026-12-07T21:28:21.632352+00:00",
+      "checked_at": "2026-12-08T20:03:58.873380+00:00",
       "notification": "accepted"
     },
     "https://reality.idnes.cz/detail/pronajem/byt/praha-6-dr-zikmunda-wintra/6b06dd10c5fc3130610cd218/": {
       "signature": "0498a2bc138698f269bdc965830029dd88dd46ca0b1f3956dff0a00b4a0e54e8",
       "rent": 37500.0,
-      "checked_at": "2026-12-07T21:28:21.632352+00:00",
+      "checked_at": "2026-12-08T20:03:58.873380+00:00",
       "notification": "accepted"
     },
     "https://reality.idnes.cz/detail/pronajem/byt/praha-6-jaselska/6b0693491dd5addd3008fa07/": {
       "signature": "6a34862de0301ab4896b2b58f061cca9ba94c7b1a87cc296df93b7105ee3af96",
       "rent": 50000.0,
-      "checked_at": "2026-12-07T21:28:21.632352+00:00",
+      "checked_at": "2026-12-08T20:03:58.873380+00:00",
       "notification": "accepted"
     },
     "https://www.sreality.cz/detail/pronajem/byt/4+kk/praha-bubenec-jaselska/3331616844": {
       "signature": "ac4490a71f0dee19b344da0a115cac54791e7183edec1816f1eda0f6dc4253ec",
       "rent": 50000,
-      "checked_at": "2026-12-07T21:28:21.632352+00:00"
+      "checked_at": "2026-12-08T20:03:58.873380+00:00"
     },
     "https://www.sreality.cz/detail/pronajem/byt/4+kk/praha-bubenec-mlynska/3963576396": {
       "signature": "05c4574ecf72aa2ba946a4651b7da4e7cd3ade5e52a5acd3bd0fac36d64adf37",
       "rent": 49000,
-      "checked_at": "2026-12-07T21:28:21.632352+00:00",
+      "checked_at": "2026-12-08T20:03:58.873380+00:00",
       "notification": "accepted"
     },
     "https://www.bezrealitky.cz/nemovitosti-byty-domy/451279-nabidka-pronajem-bytu-charlese-de-gaulla-praha-6": {
       "signature": "50afa5bab5261b7031bba09d7b3f56528b78c2ed1ee2c62d7dcfb9d3fd3d4f3f",
       "rent": 32000,
-      "checked_at": "2026-12-07T21:28:21.632352+00:00",
+      "checked_at": "2026-12-08T20:03:58.873380+00:00",
       "notification": "accepted"
     },
     "https://www.sreality.cz/detail/pronajem/byt/4+1/praha-bubenec-narodni-obrany/2176737356": {
       "signature": "f9d9f1dd058bcb819ae5b8da940e5ac1dbfb60d8b8c93b813fc4cc155dd7a3ff",
       "rent": 45000,
-      "checked_at": "2026-12-07T21:28:21.632352+00:00",
+      "checked_at": "2026-12-08T20:03:58.873380+00:00",
       "notification": "accepted"
     },
     "https://www.sreality.cz/detail/pronajem/byt/4+1/praha-holesovice-milady-horakove/2336055372": {
@@ -433,7 +433,7 @@
     "https://www.sreality.cz/detail/pronajem/byt/3+kk/praha-holesovice-nad-stolou/382492748": {
       "signature": "04aa10f2a7da553845192995a521d819112551be8a5a9ce4fc28804edaba5b7a",
       "rent": 40000,
-      "checked_at": "2026-12-07T21:28:21.632352+00:00",
+      "checked_at": "2026-12-08T20:03:58.873380+00:00",
       "notification": "accepted"
     },
     "https://www.sreality.cz/detail/pronajem/byt/3+kk/praha-bubenec-terronska/1008951372": {
@@ -450,13 +450,19 @@
     "https://www.sreality.cz/detail/pronajem/byt/5+1/praha-bubenec-havanska/3984744524": {
       "signature": "6837e111ec7376d0b62adf442722fa6d9fac04ea529fa53b5fa076184928f7df",
       "rent": 39000,
-      "checked_at": "2026-12-07T21:28:21.632352+00:00",
+      "checked_at": "2026-12-08T20:03:58.873380+00:00",
       "notification": "accepted"
     },
     "https://reality.idnes.cz/detail/pronajem/byt/praha-7-havanska/6b168f3ea4174af780065802/": {
       "signature": "e17a2e0e9cde9c94e31182f52a1f8a32dbe1a59df6441ab35e934a0ba494901f",
       "rent": 39000.0,
-      "checked_at": "2026-12-07T21:28:21.632352+00:00"
+      "checked_at": "2026-12-08T20:03:58.873380+00:00"
+    },
+    "https://www.sreality.cz/detail/pronajem/byt/4+1/praha-holesovice-milady-horakove/2095079500": {
+      "signature": "9010f689e288e2f9e2feecb5f6ad29f5a919a312742163b4da151d0a93b779de",
+      "rent": 45000,
+      "checked_at": "2026-12-08T20:03:58.873380+00:00",
+      "notification": "accepted"
     }
   },
   "announced": [
@@ -15052,12 +15058,267 @@
       ],
       "url": "https://www.sreality.cz/detail/pronajem/byt/5+1/praha-bubenec-havanska/3984744524",
       "rent": 39000
+    },
+    {
+      "identity": [
+        "milady horakove",
+        140,
+        "4+1"
+      ],
+      "shingles": [
+        "00f546860ddb6a29",
+        "0118b31784c39ac1",
+        "01b031857ed03d26",
+        "02540a2f570c88af",
+        "02c5dce64ecdd269",
+        "033b28214929818b",
+        "03479151f280c236",
+        "03da910ad878a967",
+        "04a7c4b24e253ae3",
+        "052a056c30725df3",
+        "058a3b7f5d0fc528",
+        "0a038e39efcd68d2",
+        "0cb4787527e90b00",
+        "0f17b598445ac7d3",
+        "0fb6a0ec6ab27fb7",
+        "10d882b52d55e20c",
+        "12997c1b989dba67",
+        "13bfd7d12968d309",
+        "147da2d44166b46f",
+        "153ac229bcfec0b9",
+        "1552c181281da357",
+        "15e088cb38cb7ab3",
+        "162cf30d4722c079",
+        "1af4091406a83de8",
+        "1b060a8d27c21600",
+        "1b0f619258cc2fa3",
+        "22491a14313403d9",
+        "23bd828104755b92",
+        "252d36268a089e6e",
+        "255100890dc15341",
+        "257ecb16ffece546",
+        "260dabd9bb36ebcc",
+        "276b1131da094048",
+        "2811f7997f419dff",
+        "2888fa8e16efdd7d",
+        "291b025412e023eb",
+        "2b4ef805302e1102",
+        "2b802a480f0aebbf",
+        "2d0d0a2dbe86d1b1",
+        "2d2ece28793b9075",
+        "2e67509d4da663b7",
+        "2e7476bafdbbc9f5",
+        "305f89c3ca5f33f9",
+        "31495e425c948fc3",
+        "318cc32b45b86344",
+        "31c789842ed56c00",
+        "322472df2b2ffbef",
+        "32ae4cbc8eba4464",
+        "3612619e16478dd4",
+        "38d0f9004774dc8b",
+        "3a912a54360daf26",
+        "3ab4a2e2f5877de8",
+        "3c316a7de408429e",
+        "3c46778a70784e38",
+        "3cfce8422068d3f4",
+        "3e2026e2d3058107",
+        "40f12f4c33c842e6",
+        "4176a9caa2a2d654",
+        "4381dafc650bcaf2",
+        "45d660cb6c982cce",
+        "4718bcdea87aa51e",
+        "48eb6771abb8aa4b",
+        "490cdee9bdc41ad9",
+        "494b0a1f7032109e",
+        "4a788a82be788c58",
+        "4ab00be572e6819f",
+        "4e87df6de97520e5",
+        "4eec680d57fa2d4b",
+        "552bd73b81878fbd",
+        "555636e23aa27c58",
+        "56592614796fefe7",
+        "5688fa169aff53f9",
+        "5829818ec019da09",
+        "5863d5bb1786b1b6",
+        "592410deb48fd7c6",
+        "5d11981d7b917e49",
+        "5e77016c30fdaea6",
+        "5eb08a0a84e7035c",
+        "5f8b28995980b886",
+        "601a46c8086e5708",
+        "6103735bb9a10510",
+        "61d556a8097e5b02",
+        "628cd43a4a5581de",
+        "63402e79515d2399",
+        "63410d924fb64b86",
+        "64b4901afbf9c0bb",
+        "64fb4002d8ae2be4",
+        "65050edd125af997",
+        "66ed6997b26a45a2",
+        "672026572d550dd9",
+        "6791de7bd034f153",
+        "68c6198e8d508217",
+        "692e8d31dc5638cd",
+        "695f60287b98e0b9",
+        "6b889795813cd369",
+        "6d94e08d85766492",
+        "6f0d3cc3f5d24c8b",
+        "6fe79ff940437ed5",
+        "70844103644a3068",
+        "729ad0b257f19640",
+        "7520178a6c79e2b1",
+        "752e06db3993428d",
+        "764c9bd3dd4a7e60",
+        "77016667b83080d1",
+        "772dadebf80ee599",
+        "77adb735a52bbb2f",
+        "799bb88020d91edf",
+        "7a0c4b6672bdf7ba",
+        "7a43b2d762e9b85b",
+        "7af6ad29a0e65e93",
+        "7c6e44299b0ee8e6",
+        "7c76d26558a72088",
+        "7d2db78eb82e4c7d",
+        "7fa5fcb08f4f2422",
+        "7fcfcb6f75aa7b6b",
+        "8172e398fc1dfa98",
+        "822c487f50a3129a",
+        "8249c2b842d49a91",
+        "82f2bc52c02d1f46",
+        "837a3a3cff2e772f",
+        "842a34c0e2821068",
+        "8447b376d756f4c1",
+        "856aa163cecd3b85",
+        "86ce6adb639b11c1",
+        "87a241a7c0fb169a",
+        "8851c53c8b4511b2",
+        "88ab82358b86783b",
+        "8a721b921ac862d6",
+        "8c19c8504a610104",
+        "8ccc3de5668f3d1f",
+        "8cef698849c7af5f",
+        "8d09b11faceb412a",
+        "8d19dcddf091115e",
+        "8d279e7b29f12fbf",
+        "8d41349ab9cb5427",
+        "8d9aa3e8ddaf39c0",
+        "8e4b5275d3ffe3e5",
+        "8e73aef9de1f6fe6",
+        "8e956804f129bad4",
+        "8eb6978bd95e0a42",
+        "8f5a8000b611cffb",
+        "9009295d198821f5",
+        "90a504379d7eede7",
+        "9206d8424ae12c69",
+        "928511763989b1a3",
+        "92b1199dbe5e9758",
+        "9391064f4a56b7c5",
+        "940195f2c665d3a0",
+        "95b64a1f792967c2",
+        "97f12a34bb4b8e60",
+        "997c13f66dd8c34a",
+        "9a190262d2bca9f9",
+        "9ca45df85be13d49",
+        "9de4970b81738643",
+        "9e15b7570dc0f873",
+        "9efedc96485cf46a",
+        "a0441f32f695d362",
+        "a20dede046ad9915",
+        "a2da155497ce0355",
+        "a4ace7643f1a90f1",
+        "a58c60ee3c77a768",
+        "a8c476980ce7f53f",
+        "a8cb4e395408ea6f",
+        "a91c6cdd12107bad",
+        "aac290fb79be8b85",
+        "aafdcdfb388b4dd8",
+        "ac1bff417c3c2ee7",
+        "ac5d7bf31522deb6",
+        "ac830b07b56a4d4f",
+        "af697b3722e05439",
+        "b0476b7fb860451d",
+        "b0a8c82392c0f62c",
+        "b1077325699e4ddb",
+        "b1b1317c0ad7e247",
+        "b2b4f6a099aae822",
+        "b2f4e53d415ec57f",
+        "b31aed37cf44b1b9",
+        "b3cb4bf5e5bc7e3d",
+        "b4a915b07f5e9ffc",
+        "b54da3e79979b7ae",
+        "b61060451949edaa",
+        "ba3b2ae4a65895de",
+        "bb1c9ee6c80d3678",
+        "bb96fd02d232d555",
+        "bcd5b3a990da5873",
+        "bd14f14fd6385940",
+        "bee3041bcd87b152",
+        "c029fb5270b5795a",
+        "c11d575275ad2662",
+        "c1500ad30c7195e0",
+        "c15ebf2cb06e9251",
+        "c1a7319e6b0bbd3b",
+        "c37abe264c1aac31",
+        "c3fd19857d2c8d7c",
+        "c5295aa8147ba477",
+        "c5d33abb860fcd6e",
+        "c6ba635a24369b60",
+        "c741326d23a94431",
+        "c764d74eadf9b031",
+        "ca6b53e123e9294c",
+        "cac62692ea9f2faf",
+        "cbdd78d9d2746ad5",
+        "cd043038f925e39e",
+        "cffbdb04cd043e7b",
+        "d10cc50fe28c9dc7",
+        "d121559c47acf3bb",
+        "d39610d59609e076",
+        "d4fe83229c0beb98",
+        "d973f423683fc0ca",
+        "d9eeb44568c07172",
+        "db119240fe691826",
+        "df7efd44482a8b9d",
+        "dfdf98d9a03cc7bf",
+        "e188a000b1f8521c",
+        "e1e3bb8ea49d7d6a",
+        "e1f655c404baf011",
+        "e35b16856b27b21d",
+        "e49d3881c6cebc6f",
+        "e5bd47edfa2abb42",
+        "e6d7fe0d26d5a4bc",
+        "e73df28eb0c4bd99",
+        "e7d0ca02b5cae183",
+        "e84ecbffbd4551da",
+        "ea9cfe297a5211ca",
+        "eb2c38a71d89079f",
+        "ebee3cbdd1dc15aa",
+        "ed428c674d90adac",
+        "edcc8dfd9c165b55",
+        "ee063f0fa7ea7fb9",
+        "ee1402880d506714",
+        "ef23e6cc0d1a7ce0",
+        "ef2a439eac84f142",
+        "f19e71b4f8b863ac",
+        "f1b17abc15114c65",
+        "f1fb56bd56b5511a",
+        "f212c74d8983e4fa",
+        "f68a6921c48b4162",
+        "f6c05ee523e79d25",
+        "f6d830c995a15da1",
+        "f8a1fe95d664d2eb",
+        "f8c9a0717b6e81d3",
+        "fae04e3a4d78b907",
+        "fd4f6d78f224b601",
+        "fe975201d39723ed"
+      ],
+      "url": "https://www.sreality.cz/detail/pronajem/byt/4+1/praha-holesovice-milady-horakove/2095079500",
+      "rent": 45000
     }
   ],
   "health": {
     "sreality": {
       "pages": 1,
-      "discovered": 26,
+      "discovered": 20,
       "errors": []
     },
     "bezrealitky": {
@@ -15072,9 +15333,9 @@
     },
     "idnes": {
       "pages": 3,
-      "discovered": 74,
+      "discovered": 72,
       "errors": []
     }
   },
-  "last_check": "2026-12-07T21:28:21.632352+00:00"
+  "last_check": "2026-12-08T20:03:58.873380+00:00"
 }
