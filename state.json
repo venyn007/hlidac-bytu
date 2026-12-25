@@ -3,7 +3,7 @@
     "https://www.sreality.cz/detail/pronajem/byt/4+kk/praha-bubenec-n-a-nekrasova/2511282252": {
       "signature": "f449deded56333392e63bedf05991a0fc7b29a966bd8806bffe39bb7c6f915af",
       "rent": 42990,
-      "checked_at": "2026-12-24T22:32:51.311026+00:00",
+      "checked_at": "2026-12-25T15:29:52.654001+00:00",
       "notification": "accepted"
     },
     "https://www.sreality.cz/detail/pronajem/byt/4+1/praha-bubenec-lotysska/903549004": {
@@ -19,13 +19,13 @@
     "https://www.sreality.cz/detail/pronajem/byt/3+kk/praha-bubenec-ovenecka/3737485388": {
       "signature": "15d07b9e8986d52111781bdb3408f143a948f7820b4c0f324c3c79cc8fbc7f57",
       "rent": 40000,
-      "checked_at": "2026-12-24T22:32:51.311026+00:00",
+      "checked_at": "2026-12-25T15:29:52.654001+00:00",
       "notification": "accepted"
     },
     "https://www.sreality.cz/detail/pronajem/byt/3+kk/praha-bubenec-eliasova/924848204": {
       "signature": "9ac9989571cbfb0bf9db57b567db73f384e11f9511f58385ab8f2d1adbc277a8",
       "rent": 55000,
-      "checked_at": "2026-12-24T22:32:51.311026+00:00"
+      "checked_at": "2026-12-25T15:29:52.654001+00:00"
     },
     "https://www.sreality.cz/detail/pronajem/byt/3+1/praha-hradcany-na-valech/1581191244": {
       "signature": "0662de31831166519d452055fcc8d117167757d23f5e6e291707edd07e442436",
@@ -53,13 +53,13 @@
     "https://www.sreality.cz/detail/pronajem/byt/4+kk/praha-bubenec-dr-zikmunda-wintra/119144524": {
       "signature": "b7261d5e04275c8db546293ee9c9a71ed5378e678517a9d8bf706cfc7bc7aa36",
       "rent": 45000,
-      "checked_at": "2026-12-24T22:32:51.311026+00:00",
+      "checked_at": "2026-12-25T15:29:52.654001+00:00",
       "notification": "accepted"
     },
     "https://www.sreality.cz/detail/pronajem/byt/3+kk/praha-bubenec-letenske-namesti/2340298828": {
       "signature": "a5c4f283a529e90c94141a8b640c44c0ae6d567d8df3e319c676571bc5b64a63",
       "rent": 41000,
-      "checked_at": "2026-12-24T22:32:51.311026+00:00",
+      "checked_at": "2026-12-25T15:29:52.654001+00:00",
       "notification": "accepted"
     },
     "https://www.sreality.cz/detail/pronajem/byt/4+1/praha-holesovice-milady-horakove/3019837516": {
@@ -95,7 +95,7 @@
     "https://www.sreality.cz/detail/pronajem/byt/3+1/praha-bubenec-milady-horakove/1584341068": {
       "signature": "cb909ef0218bf9b6f9cc71c5c2a8b8c6cea386aa4e4af67c1d73529a7bdd7611",
       "rent": 37000,
-      "checked_at": "2026-12-24T22:32:51.311026+00:00",
+      "checked_at": "2026-12-25T15:29:52.654001+00:00",
       "notification": "accepted"
     },
     "https://www.sreality.cz/detail/pronajem/byt/3+1/praha-bubenec-socharska/130945100": {
@@ -106,13 +106,13 @@
     "https://www.sreality.cz/detail/pronajem/byt/3+1/praha-bubenec-bubenecska/356388940": {
       "signature": "d4be0ebc213d1118504d8244e33b1aadaad6bf579ebc958a9dfbb3ae26a3b32f",
       "rent": 41900,
-      "checked_at": "2026-12-24T22:32:51.311026+00:00",
+      "checked_at": "2026-12-25T15:29:52.654001+00:00",
       "notification": "accepted"
     },
     "https://www.sreality.cz/detail/pronajem/byt/3+kk/praha-bubenec-bubenecska/1865289804": {
       "signature": "a03904bbdf187daeaa0b0dc56d6ea98236d4a73f25698f1aec566a970f1fc681",
       "rent": 39000,
-      "checked_at": "2026-12-24T22:32:51.311026+00:00",
+      "checked_at": "2026-12-25T15:29:52.654001+00:00",
       "notification": "accepted"
     },
     "https://www.sreality.cz/detail/pronajem/byt/3+1/praha-hradcany-na-valech/213696588": {
@@ -138,7 +138,7 @@
     "https://reality.idnes.cz/detail/pronajem/byt/praha-7-ovenecka/6acf92b59cd0fa3396024a0c/": {
       "signature": "4ee0eb2b403937056ac65ea42a19de4b35f357b4041a3afa71ec0748dcae7935",
       "rent": 40000.0,
-      "checked_at": "2026-12-24T22:32:51.311026+00:00"
+      "checked_at": "2026-12-25T15:29:52.654001+00:00"
     },
     "https://reality.idnes.cz/detail/pronajem/byt/praha-6-dr-zikmunda-wintra/6ac5fc9685c9e13559007042/": {
       "signature": "6a8da700c5bdc6b70fdefe43496be096c4219feb7ee25a42bfb2ecbaa7eb8261",
@@ -148,19 +148,19 @@
     "https://reality.idnes.cz/detail/pronajem/byt/praha-6-dr-zikmunda-wintra/6ad869649f17aa0989033c63/": {
       "signature": "34fb67dabcb9f4279d271cc048d3e2c60156e7e9ed81caa4540e01d2253cfacb",
       "rent": 45000.0,
-      "checked_at": "2026-12-24T22:32:51.311026+00:00",
+      "checked_at": "2026-12-25T15:29:52.654001+00:00",
       "notification": "accepted"
     },
     "https://reality.idnes.cz/detail/pronajem/byt/praha-7-letenske-namesti/6ab129c39d083e82ee089f9b/": {
       "signature": "0b2653c8fe180033bbde37184e1d79de4a36cd701a750fe5c3aaf095bfc31a42",
       "rent": 41000.0,
-      "checked_at": "2026-12-24T22:32:51.311026+00:00",
+      "checked_at": "2026-12-25T15:29:52.654001+00:00",
       "notification": "accepted"
     },
     "https://reality.idnes.cz/detail/pronajem/byt/praha-7-milady-horakove/6aaff04b75fde59c48098ce2/": {
       "signature": "c6353f17a89a84dacd5f9abfc9e5f3879cab44d9ddaa78d8d185eaca035e60b9",
       "rent": 37000.0,
-      "checked_at": "2026-12-24T22:32:51.311026+00:00"
+      "checked_at": "2026-12-25T15:29:52.654001+00:00"
     },
     "https://reality.idnes.cz/detail/pronajem/byt/praha-7-socharska/6ac7fb54f2dbf1219900b1b7/": {
       "signature": "1e940da01c9b90da8fe7138a0d12524a98b80be292841c55e51ea7b6260d1543",
@@ -170,17 +170,17 @@
     "https://reality.idnes.cz/detail/pronajem/byt/praha-6-bubenecska/6ac79a2837477d7fb4001be9/": {
       "signature": "7a661144ef5f2b9b308597518f8cb0b7909906e0d5ab07917677e5676d7b79d4",
       "rent": 41900.0,
-      "checked_at": "2026-12-24T22:32:51.311026+00:00"
+      "checked_at": "2026-12-25T15:29:52.654001+00:00"
     },
     "https://reality.idnes.cz/detail/pronajem/byt/praha-6-bubenecska/6ac799a38eb9c8c3df0b0c56/": {
       "signature": "2f4f4250b6db36cfbc0f29a83333b4445c404b8e7d12f7a318b967f052421930",
       "rent": 39000.0,
-      "checked_at": "2026-12-24T22:32:51.311026+00:00"
+      "checked_at": "2026-12-25T15:29:52.654001+00:00"
     },
     "https://reality.idnes.cz/detail/pronajem/byt/praha-6-n-a-nekrasova/6ab100e54062a98e29093edf/": {
       "signature": "50e2d2c2199007dff635c5a2cfb4f75e125c510139021278b0bd9faf10e42fc8",
       "rent": 49900.0,
-      "checked_at": "2026-12-24T22:32:51.311026+00:00"
+      "checked_at": "2026-12-25T15:29:52.654001+00:00"
     },
     "https://reality.idnes.cz/detail/pronajem/byt/praha-7-havanska/6a5ddd48797190205e0afb1c/": {
       "signature": "1b65127076f428b9ec5c25b9cc1b4b9cc6e1e9426913c054952bed120ae2bd25",
@@ -227,7 +227,7 @@
     "https://www.sreality.cz/detail/pronajem/byt/3+kk/praha-bubenec-milady-horakove/170324044": {
       "signature": "a936d7d93da0d92495016a395762a30152423428b93a9fdd615d6bf3bf739955",
       "rent": 35000,
-      "checked_at": "2026-12-24T22:32:51.311026+00:00",
+      "checked_at": "2026-12-25T15:29:52.654001+00:00",
       "notification": "accepted"
     },
     "https://www.sreality.cz/detail/pronajem/byt/5+1/praha-bubenec-v-sadech/2528317516": {
@@ -245,13 +245,13 @@
     "https://www.sreality.cz/detail/pronajem/byt/3+kk/praha-dejvice-jaselska/632947532": {
       "signature": "44db37d29674d57523e9b2d4a7d17ccc798593b00f4ca63ef5dd201b07bff6f7",
       "rent": 48000,
-      "checked_at": "2026-12-24T22:32:51.311026+00:00",
+      "checked_at": "2026-12-25T15:29:52.654001+00:00",
       "notification": "uncertain_or_failed"
     },
     "https://reality.idnes.cz/detail/pronajem/byt/praha-7-milady-horakove/6a4210f4124d652f9707fc05/": {
       "signature": "488774b1318c5318ecd0858df8e982af81384f9cc15dd1a6df6ca8e6a9cd3fe2",
       "rent": 37000.0,
-      "checked_at": "2026-12-24T22:32:51.311026+00:00"
+      "checked_at": "2026-12-25T15:29:52.654001+00:00"
     },
     "https://reality.idnes.cz/detail/pronajem/byt/praha-milady-horakove/6adcf2cb0acfd6f5f60acd1d/": {
       "signature": "bc4727156fa794ddf51f09ae22b667a2f20623b24e91ccd6f333779a408f7b6d",
@@ -290,7 +290,7 @@
     "https://www.bezrealitky.cz/nemovitosti-byty-domy/294703-nabidka-pronajem-bytu-puskinovo-namesti": {
       "signature": "a06e565368a3fffc0484af0051819ddc56291505bfd500cc8aaedea37103941a",
       "rent": 38000,
-      "checked_at": "2026-12-24T22:32:51.311026+00:00",
+      "checked_at": "2026-12-25T15:29:52.654001+00:00",
       "notification": "accepted"
     },
     "https://reality.idnes.cz/detail/pronajem/byt/praha-6-muchova/6ae86ca418860a3da80992e0/": {
@@ -384,7 +384,7 @@
     "https://www.sreality.cz/detail/pronajem/byt/3+1/praha-bubenec-dr-zikmunda-wintra/773546060": {
       "signature": "510e8f8733dcb1041b7a99c2bba656dfa671781a0321781fffc95b372cca2f5d",
       "rent": 37500,
-      "checked_at": "2026-12-24T22:32:51.311026+00:00",
+      "checked_at": "2026-12-25T15:29:52.654001+00:00",
       "notification": "accepted"
     },
     "https://reality.idnes.cz/detail/pronajem/byt/praha-6-dr-zikmunda-wintra/6b06dd10c5fc3130610cd218/": {
@@ -396,24 +396,24 @@
     "https://reality.idnes.cz/detail/pronajem/byt/praha-6-jaselska/6b0693491dd5addd3008fa07/": {
       "signature": "6a34862de0301ab4896b2b58f061cca9ba94c7b1a87cc296df93b7105ee3af96",
       "rent": 50000.0,
-      "checked_at": "2026-12-24T22:32:51.311026+00:00",
+      "checked_at": "2026-12-25T15:29:52.654001+00:00",
       "notification": "accepted"
     },
     "https://www.sreality.cz/detail/pronajem/byt/4+kk/praha-bubenec-jaselska/3331616844": {
       "signature": "ac4490a71f0dee19b344da0a115cac54791e7183edec1816f1eda0f6dc4253ec",
       "rent": 50000,
-      "checked_at": "2026-12-24T22:32:51.311026+00:00"
+      "checked_at": "2026-12-25T15:29:52.654001+00:00"
     },
     "https://www.sreality.cz/detail/pronajem/byt/4+kk/praha-bubenec-mlynska/3963576396": {
       "signature": "05c4574ecf72aa2ba946a4651b7da4e7cd3ade5e52a5acd3bd0fac36d64adf37",
       "rent": 49000,
-      "checked_at": "2026-12-24T15:28:18.929785+00:00",
+      "checked_at": "2026-12-25T15:29:52.654001+00:00",
       "notification": "accepted"
     },
     "https://www.bezrealitky.cz/nemovitosti-byty-domy/451279-nabidka-pronajem-bytu-charlese-de-gaulla-praha-6": {
       "signature": "50afa5bab5261b7031bba09d7b3f56528b78c2ed1ee2c62d7dcfb9d3fd3d4f3f",
       "rent": 32000,
-      "checked_at": "2026-12-24T22:32:51.311026+00:00",
+      "checked_at": "2026-12-25T15:29:52.654001+00:00",
       "notification": "accepted"
     },
     "https://www.sreality.cz/detail/pronajem/byt/4+1/praha-bubenec-narodni-obrany/2176737356": {
@@ -454,30 +454,30 @@
     "https://www.sreality.cz/detail/pronajem/byt/5+1/praha-bubenec-havanska/3984744524": {
       "signature": "6837e111ec7376d0b62adf442722fa6d9fac04ea529fa53b5fa076184928f7df",
       "rent": 39000,
-      "checked_at": "2026-12-24T15:28:18.929785+00:00",
+      "checked_at": "2026-12-25T15:29:52.654001+00:00",
       "notification": "accepted"
     },
     "https://reality.idnes.cz/detail/pronajem/byt/praha-7-havanska/6b168f3ea4174af780065802/": {
       "signature": "e17a2e0e9cde9c94e31182f52a1f8a32dbe1a59df6441ab35e934a0ba494901f",
       "rent": 39000.0,
-      "checked_at": "2026-12-24T22:32:51.311026+00:00"
+      "checked_at": "2026-12-25T15:29:52.654001+00:00"
     },
     "https://www.sreality.cz/detail/pronajem/byt/4+1/praha-holesovice-milady-horakove/2095079500": {
       "signature": "9010f689e288e2f9e2feecb5f6ad29f5a919a312742163b4da151d0a93b779de",
       "rent": 45000,
-      "checked_at": "2026-12-24T22:32:51.311026+00:00",
+      "checked_at": "2026-12-25T15:29:52.654001+00:00",
       "notification": "accepted"
     },
     "https://www.sreality.cz/detail/pronajem/byt/4+kk/praha-bubenec-mlynska/4281819212": {
       "signature": "6320184cfebc196c77895f401e53f480e09d9b8f7686ac2d4766a1b1734c8e6a",
       "rent": 49000,
-      "checked_at": "2026-12-24T22:32:51.311026+00:00",
+      "checked_at": "2026-12-25T15:29:52.654001+00:00",
       "notification": "accepted"
     },
     "https://www.sreality.cz/detail/pronajem/byt/3+kk/praha-bubenec-terronska/959864908": {
       "signature": "782d5598438d84a89405e4c23e0744296f922e41d979b95f624272f0407f5c16",
       "rent": 42900,
-      "checked_at": "2026-12-24T22:32:51.311026+00:00"
+      "checked_at": "2026-12-25T15:29:52.654001+00:00"
     },
     "https://reality.idnes.cz/detail/pronajem/byt/praha-6-terronska/6b1aa1a9f8537b16c604db44/": {
       "signature": "7d89469a78ec1081f96230681b50398c2abe4707b030045f3cc15bae35f9455b",
@@ -487,13 +487,13 @@
     "https://reality.idnes.cz/detail/pronajem/byt/praha-6-dr-zikmunda-wintra/6b22784d4c540bbc02061087/": {
       "signature": "0498a2bc138698f269bdc965830029dd88dd46ca0b1f3956dff0a00b4a0e54e8",
       "rent": 37500.0,
-      "checked_at": "2026-12-24T22:32:51.311026+00:00",
+      "checked_at": "2026-12-25T15:29:52.654001+00:00",
       "notification": "accepted"
     },
     "https://reality.idnes.cz/detail/pronajem/byt/praha-6-terronska/6b2263cd73da6c072004e4fa/": {
       "signature": "7d89469a78ec1081f96230681b50398c2abe4707b030045f3cc15bae35f9455b",
       "rent": 42900.0,
-      "checked_at": "2026-12-24T22:32:51.311026+00:00"
+      "checked_at": "2026-12-25T15:29:52.654001+00:00"
     },
     "https://www.sreality.cz/detail/pronajem/byt/3+kk/praha-holesovice-nad-stolou/4047065164": {
       "signature": "69b50e4493be82a2f9a93773a0c05654f6eb6a3b6077c2de27d79234606cf300",
@@ -504,7 +504,7 @@
     "https://www.sreality.cz/detail/pronajem/byt/4+1/praha-holesovice-milady-horakove/1225281612": {
       "signature": "8466d0740b07ace6e40b97288b5a4cccc9d06ba119d13018b3850b9e28fca0be",
       "rent": 45000,
-      "checked_at": "2026-12-24T22:32:51.311026+00:00",
+      "checked_at": "2026-12-25T15:29:52.654001+00:00",
       "notification": "accepted"
     }
   },
@@ -17612,7 +17612,7 @@
   "health": {
     "sreality": {
       "pages": 1,
-      "discovered": 21,
+      "discovered": 23,
       "errors": []
     },
     "bezrealitky": {
@@ -17627,9 +17627,9 @@
     },
     "idnes": {
       "pages": 3,
-      "discovered": 69,
+      "discovered": 68,
       "errors": []
     }
   },
-  "last_check": "2026-12-24T22:32:51.311026+00:00"
+  "last_check": "2026-12-25T15:29:52.654001+00:00"
 }
